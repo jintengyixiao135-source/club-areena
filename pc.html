@@ -1,0 +1,586 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CLUB AREENA | 木更津のキャバクラ</title>
+<meta name="description" content="木更津駅西口から徒歩8分。21:00〜LAST、月曜定休。楽しく飲んで癒される夜を。ご来店・キャスト募集はお電話またはInstagramのDMから。">
+<meta property="og:title" content="CLUB AREENA | 木更津のキャバクラ">
+<meta property="og:description" content="楽しく飲んで癒される夜を。木更津駅西口から徒歩8分。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://jintengyixiao135-source.github.io/club-areena/img/hero.jpg">
+<meta name="theme-color" content="#09060f">
+<script>/* PC版は横幅を前提にした構成。スマホ幅で開かれたらスマホ版(index.html)へ */if(matchMedia('(max-width:767px)').matches)location.replace('index.html'+location.search+location.hash)</script>
+<script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('mo')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;700&family=Oswald:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* PC版: 横幅を使った構成。店内写真の背景、紫ひとつで統一。求人だけラベンダーの明るい紙面。 */
+:root{
+  --bg:#09060f; --line:rgba(205,170,255,.26);
+  --vio:#a56bff; --orc:#dcc2ff; --mag:#e25cc9;
+  --text:#f6f0fb; --sub:#b8abca;
+  --paper:#dfcff4; --ink:#241a33; --ink2:#5b4d72; --vio-d:#6f35c9;
+  --grad:linear-gradient(100deg,#8a4dff,#c24fe0 60%,#e25cc9);
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;background:#05030a}
+body{background:#05030a;color:var(--text);font-family:"Noto Sans JP",sans-serif;line-height:1.95;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+.c{max-width:1240px;margin:0 auto;padding:0 56px}
+.lab{font-family:"Oswald",sans-serif;font-weight:400;letter-spacing:.38em;font-size:13px;color:var(--orc);text-transform:uppercase;display:flex;align-items:center;gap:16px}
+.lab::after{content:"";height:1px;width:64px;background:linear-gradient(90deg,var(--orc),transparent)}
+.h2{font-family:"Noto Serif JP",serif;font-weight:700;font-size:clamp(34px,3.4vw,52px);line-height:1.5;letter-spacing:.06em;margin:18px 0 26px;text-shadow:0 2px 24px rgba(0,0,0,.5)}
+.hl{color:var(--orc)}
+.sec{padding:140px 0;position:relative}
+
+/* 背景ステージ */
+.stage{position:fixed;inset:0;z-index:0;overflow:hidden;background:#07040c}
+.stage .layer{position:absolute;inset:0;opacity:0;transition:opacity 1.8s ease}
+.stage .layer.on{opacity:1}
+.stage img{width:100%;height:100%;object-fit:cover}
+.mo .stage .layer.on img{animation:kb 22s ease-out forwards}
+.stage .shade{position:absolute;inset:0;opacity:.74;transition:opacity 1.4s ease;background:radial-gradient(ellipse at 70% 20%,rgba(140,70,255,.3),transparent 60%),linear-gradient(180deg,rgba(9,6,15,.55),rgba(9,6,15,.8) 60%,rgba(9,6,15,.92))}
+html.lite .stage .shade{opacity:.4}
+main{position:relative;z-index:1}
+
+/* ロゴ */
+.logo-wrap{position:relative;display:block}
+.logo-wrap .logo{width:100%;display:block;filter:drop-shadow(0 0 18px rgba(190,120,255,.6)) drop-shadow(0 0 54px rgba(150,70,255,.4))}
+.logo-wrap .sweep{position:absolute;inset:0;-webkit-mask:url(img/logo.png) center/contain no-repeat;mask:url(img/logo.png) center/contain no-repeat;background:linear-gradient(105deg,transparent 38%,rgba(255,255,255,.95) 50%,transparent 62%);background-size:260% 100%;background-position:130% 0}
+.mo .logo-wrap .logo{animation:glow 3.8s ease-in-out infinite}
+.mo .logo-wrap .sweep{animation:sweep 4.4s 1.2s ease-in-out infinite}
+
+/* ボタン */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:20px 38px;border-radius:999px;text-decoration:none;font-weight:700;font-size:16px;letter-spacing:.12em;position:relative;overflow:hidden;white-space:nowrap}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.tel{background:var(--grad);color:#fff;box-shadow:0 12px 40px -10px rgba(180,90,255,.65)}
+.btn.dm{border:1px solid var(--orc);color:var(--text);background:rgba(9,6,15,.4);backdrop-filter:blur(6px)}
+.mo .btn.tel::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-20deg);animation:btnShine 3.8s 1s infinite}
+.mo .btn{transition:translate .3s var(--ease),box-shadow .3s}
+.btn.dm:hover{background:rgba(220,194,255,.14)}
+.btns{display:flex;gap:16px;flex-wrap:wrap}
+
+/* ヘッダー */
+.hd{position:fixed;top:0;left:0;right:0;z-index:80;height:80px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;transition:background .5s,backdrop-filter .5s,border-color .5s;border-bottom:1px solid transparent}
+.hd.solid{background:rgba(9,6,15,.78);backdrop-filter:blur(14px);border-color:var(--line)}
+.hd .lg{width:150px;opacity:0;pointer-events:none;transition:opacity .6s}
+.hd.solid .lg{opacity:1;pointer-events:auto}
+.hd .lg img{width:100%;filter:drop-shadow(0 0 10px rgba(190,120,255,.5))}
+.hd nav{display:flex;gap:34px;font-family:"Oswald",sans-serif;font-size:13px;letter-spacing:.28em;text-transform:uppercase}
+.hd nav a{text-decoration:none;color:#e7dcf6;position:relative;padding:6px 0}
+.hd nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--orc);transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease)}
+.hd nav a:hover::after{transform:scaleX(1)}
+.hd .r{display:flex;align-items:center;gap:22px}
+.hd .tel-n{font-family:"Oswald",sans-serif;font-size:20px;letter-spacing:.1em;text-decoration:none;color:#f3e8ff}
+.hd .btn{padding:12px 24px;font-size:13px}
+
+/* hero */
+.hero{min-height:100vh;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:40px;padding:120px 56px 80px;max-width:1440px;margin:0 auto;position:relative}
+.hero .logo-wrap{width:min(680px,100%);margin-left:-18px}
+.hero .eyebrow{font-family:"Oswald",sans-serif;letter-spacing:.4em;font-size:13px;color:var(--orc);margin-bottom:6px}
+.hero h1{font-family:"Noto Serif JP",serif;font-weight:700;font-size:clamp(42px,4.4vw,68px);line-height:1.45;letter-spacing:.08em;margin:18px 0 14px;text-shadow:0 2px 30px rgba(0,0,0,.7)}
+.hero .sub{color:#e3d8f1;letter-spacing:.14em;margin-bottom:22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px}
+.chips span{border:1px solid var(--line);background:rgba(9,6,15,.55);padding:5px 16px;font-size:13px;letter-spacing:.08em;color:#eadcfb;border-radius:999px}
+.hero-cards{position:relative;height:min(78vh,720px)}
+.hero-cards figure{position:absolute;width:min(250px,40%);aspect-ratio:3/4;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 70px rgba(0,0,0,.65),0 0 50px rgba(140,70,255,.22)}
+.hero-cards img{width:100%;height:100%;object-fit:cover}
+.hero-cards .a{left:4%;top:2%}
+.hero-cards .b{right:2%;top:14%}
+.hero-cards .c{left:20%;bottom:0;padding:0;margin:0;max-width:none} /* .c(コンテナ)の余白を打ち消す */
+.hero-cards .d{right:12%;bottom:-2%;width:min(190px,30%)}
+.scroll{position:absolute;left:56px;bottom:30px;font-family:"Oswald",sans-serif;letter-spacing:.4em;font-size:11px;color:var(--sub);display:flex;align-items:center;gap:14px}
+.scroll i{display:block;width:1px;height:54px;background:linear-gradient(var(--orc),transparent);transform-origin:top}
+.mo .scroll i{animation:drop 2.2s ease-in-out infinite}
+.hero .pt{position:absolute;inset:0;z-index:0;pointer-events:none;width:100%;height:100%}
+.hero>*{position:relative;z-index:1}
+.hero>.pt{position:absolute;z-index:0}
+
+/* facts */
+.facts{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--line);background:rgba(9,6,15,.55);backdrop-filter:blur(8px)}
+.facts div{padding:44px 20px 38px;text-align:center;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font-family:"Oswald",sans-serif;font-weight:300;font-size:76px;line-height:1.1;color:#f3e8ff}
+.facts b small{font-family:"Noto Serif JP",serif;font-size:22px;margin-left:5px;color:var(--orc)}
+.facts span.t{font-size:14px;color:var(--sub);letter-spacing:.1em}
+
+/* concept */
+.concept .grid{display:grid;grid-template-columns:1fr 1.1fr;gap:90px;align-items:center}
+.concept p{color:#ddd2ea;font-size:17px}
+.concept .big{font-family:"Noto Serif JP",serif;font-size:24px;line-height:2;color:#f6f0fb;margin-bottom:22px}
+.ev{margin-top:46px;padding:28px 30px;border:1px solid var(--line);background:rgba(9,6,15,.55);backdrop-filter:blur(8px);max-width:520px}
+.ev p{font-size:15px;color:#e3d8f1;margin-bottom:14px}
+.ev a{color:var(--orc);text-decoration:none;border-bottom:1px solid var(--orc)}
+.collage{position:relative;height:680px}
+.collage .ph{position:absolute;overflow:hidden;border:1px solid var(--line);box-shadow:0 40px 90px rgba(0,0,0,.65)}
+.collage .ph img{width:100%;height:100%;object-fit:cover}
+.collage .p1{width:72%;height:440px;right:0;top:0}
+.collage .p2{width:58%;height:340px;left:0;bottom:0}
+
+/* cast (横に流れるギャラリー) */
+.cast-pin{position:relative}
+.mo .cast-pin{height:340vh}
+.cast-sticky{padding:110px 0 90px}
+.mo .cast-sticky{position:sticky;top:0;height:100vh;padding:84px 0 0;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.cast-sticky .head{padding-bottom:26px}
+.cast-sticky .lead{color:#d6c9e6}
+.track{display:flex;gap:30px;padding:10px 56px;will-change:transform;overflow-x:auto;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.mo .track{overflow:visible}
+.track figure{flex:none;width:clamp(220px,18vw,290px);aspect-ratio:3/4;overflow:hidden;position:relative;border:1px solid var(--line);box-shadow:0 26px 60px rgba(0,0,0,.6),0 0 40px rgba(140,70,255,.18)}
+.track figure.wide{width:clamp(330px,29vw,430px);aspect-ratio:4/3;align-self:flex-end}
+.track figure:nth-child(even){translate:0 34px}
+.track img{width:100%;height:100%;object-fit:cover;transition:scale 1.2s var(--ease)}
+.track figure:hover img{scale:1.06}
+.track figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 62%,rgba(40,10,70,.55));pointer-events:none}
+.castbar{height:1px;background:var(--line);margin:34px 56px 0;position:relative}
+.castbar i{position:absolute;left:0;top:-1px;height:3px;width:100%;background:var(--grad);transform-origin:left;scale:0 1}
+
+/* system */
+.sys .h2{font-size:clamp(30px,2.7vw,42px)}
+.sys{display:grid;grid-template-columns:1fr 1fr;gap:100px;align-items:start}
+.price{margin:10px 0 0}
+.price b{display:block;font-family:"Oswald",sans-serif;font-weight:300;font-size:clamp(110px,13vw,200px);line-height:1;color:#f3e8ff;white-space:nowrap;text-shadow:0 0 50px rgba(165,107,255,.6)}
+.price b small{font-family:"Noto Serif JP",serif;font-size:.2em;color:var(--orc);margin-left:8px;text-shadow:none}
+.price span.t{display:block;color:var(--sub);font-size:15px;margin-top:6px;letter-spacing:.1em}
+.rows div{display:flex;align-items:baseline;gap:14px;padding:17px 0;font-size:17px}
+.rows div::before{content:"";order:1;flex:1;border-bottom:1px dotted rgba(205,170,255,.45);transform:translateY(-5px)}
+.rows div span:first-child{order:0}
+.rows div span:last-child{order:2;font-family:"Oswald",sans-serif;font-weight:400;font-size:22px;color:#f3e8ff;letter-spacing:.04em}
+.note{font-size:13px;color:var(--sub);margin-top:14px}
+.qs{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 16px}
+.qs button{font:inherit;font-size:15px;color:var(--text);background:rgba(9,6,15,.45);border:1px solid var(--line);padding:11px 22px;cursor:pointer;letter-spacing:.05em;border-radius:999px;transition:background .3s}
+.qs button:hover{background:rgba(220,194,255,.14)}
+.qs button[aria-pressed=true]{background:var(--grad);color:#fff;border-color:transparent;font-weight:700}
+.ans{min-height:92px;padding:22px 26px;border-left:2px solid var(--vio);background:rgba(165,107,255,.1);font-size:16px;color:#eadcfb;backdrop-filter:blur(6px)}
+.sec.dim{background:linear-gradient(180deg,transparent,rgba(9,6,15,.5) 14%,rgba(9,6,15,.5) 86%,transparent)}
+
+/* recruit */
+#recruit{background:var(--paper);color:var(--ink)}
+#recruit .lab{color:var(--vio-d)}
+#recruit .lab::after{background:linear-gradient(90deg,var(--vio-d),transparent)}
+#recruit .h2{color:var(--ink);text-shadow:none}
+#recruit .hl{color:var(--vio-d)}
+.rc{display:grid;grid-template-columns:.9fr 1.1fr;gap:96px;align-items:start}
+.rc-media{position:relative;height:760px;position:sticky;top:110px}
+.rc-media .ph{position:absolute;overflow:hidden;box-shadow:0 30px 70px rgba(36,26,51,.3)}
+.rc-media .ph img{width:100%;height:100%;object-fit:cover}
+.rc-media .m1{left:0;top:0;width:78%;height:520px}
+.rc-media .m2{right:0;bottom:0;width:52%;height:340px}
+.age{display:inline-block;font-size:13px;letter-spacing:.1em;border:1px solid var(--vio-d);color:var(--vio-d);padding:3px 16px;margin-top:12px;border-radius:999px}
+.rc-lead{color:var(--ink2);font-size:17px}
+.pay{display:grid;grid-template-columns:1fr 1fr;margin-top:38px;border-block:1px solid rgba(36,26,51,.25)}
+.pay div{padding:34px 8px;text-align:center}
+.pay div:first-child{border-right:1px solid rgba(36,26,51,.25)}
+.pay small{display:block;font-size:13px;color:var(--ink2);letter-spacing:.16em}
+.pay b{font-family:"Oswald",sans-serif;font-weight:300;font-size:72px;line-height:1.15;color:var(--ink)}
+.pay span.u{font-size:15px}
+.pay-note{font-size:13px;color:var(--ink2);margin-top:12px}
+.tbl{margin:38px 0 8px}
+.tbl div{display:flex;gap:20px;padding:17px 0;border-bottom:1px solid rgba(36,26,51,.15);font-size:16px}
+.tbl div span:first-child{flex:none;width:130px;color:var(--ink2);font-size:14px}
+.tbl div span:last-child{font-weight:500}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:44px 0 38px;counter-reset:s}
+.flow li{list-style:none;position:relative;padding-top:50px;font-size:15px;border-top:1px solid rgba(36,26,51,.3)}
+.flow li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:-14px;width:28px;height:28px;border-radius:50%;background:var(--vio-d);color:#fff;font-family:"Oswald",sans-serif;font-size:13px;display:grid;place-items:center}
+.flow li small{display:block;color:var(--ink2);font-size:13px;line-height:1.7;margin-top:4px}
+#recruit .btn.dm{border-color:var(--ink);color:var(--ink);background:none}
+#recruit .btn.dm:hover{background:rgba(36,26,51,.06)}
+
+/* access */
+.acc{display:grid;grid-template-columns:1fr 1.15fr;gap:90px;align-items:center}
+.info div{display:flex;gap:20px;padding:17px 0;border-bottom:1px solid var(--line);font-size:16px}
+.info div span:first-child{flex:none;width:110px;color:var(--orc);font-size:14px}
+.acc .ph{position:relative;overflow:hidden;aspect-ratio:4/3;border:1px solid var(--line);box-shadow:0 40px 90px rgba(0,0,0,.6)}
+.acc .ph img{width:100%;height:100%;object-fit:cover}
+
+/* group */
+section[id]{scroll-margin-top:80px}
+.group .h2{font-family:"Oswald",sans-serif;font-weight:400;letter-spacing:.14em}
+.group .tag{color:#ddd2ea;font-size:17px;max-width:720px}
+.stores-cap{margin-top:34px;font-size:13px;color:var(--sub);letter-spacing:.16em}
+.stores{list-style:none;margin-top:12px;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}
+.stores li{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;padding:26px 28px;border:1px solid var(--line);background:rgba(9,6,15,.55);backdrop-filter:blur(8px)}
+.stores .nm{font-family:"Oswald",sans-serif;font-size:24px;letter-spacing:.12em;color:#f3e8ff}
+.stores .ar{font-size:14px;color:var(--sub)}
+.stores .here{margin-left:auto;font-size:12px;border:1px solid var(--orc);color:var(--orc);padding:0 12px;border-radius:999px}
+.stores .go{color:var(--orc);font-size:14px;text-decoration:none;border-bottom:1px solid var(--orc)}
+
+/* キャスト写真を出さないとき: 店内写真を横に並べるだけ(ピン留めしない) */
+.nocast .cast-pin{height:auto}
+.nocast .cast-sticky{position:static;height:auto;padding:140px 0 60px;overflow:visible}
+.nocast .track{overflow:visible;flex-wrap:wrap;justify-content:center;transform:none!important}
+.nocast .track figure{width:clamp(220px,20vw,300px)}
+.nocast .track figure.wide{width:clamp(320px,30vw,440px)}
+.nocast .castbar{display:none}
+
+/* final */
+.final{padding:150px 0 140px;text-align:center}
+.final .logo-wrap{width:min(720px,80%);margin:0 auto 10px}
+.final .lab{justify-content:center}
+.final .lab::after{display:none}
+.final .btns{justify-content:center}
+footer{padding:44px 56px 56px;font-size:13px;color:var(--sub);line-height:2;border-top:1px solid var(--line);text-align:center;letter-spacing:.05em;background:rgba(9,6,15,.75);position:relative;z-index:1}
+
+/* 動き */
+.prog{position:fixed;left:0;top:0;right:0;height:3px;z-index:100;background:var(--grad);transform-origin:0 50%;scale:0 1}
+.glowc{position:fixed;left:0;top:0;width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;pointer-events:none;z-index:2;background:radial-gradient(circle,rgba(165,107,255,.2),transparent 62%);mix-blend-mode:screen;opacity:0;transition:opacity .6s}
+.mo .rv{opacity:0;translate:0 44px;transition:opacity 1.2s ease,translate 1.2s var(--ease);transition-delay:calc(var(--i,0)*.1s)}
+.mo .rv.on{opacity:1;translate:0 0}
+.mo .split .ln{display:block;overflow:hidden;padding-bottom:.12em}
+.mo .split .li{display:block;translate:0 115%;transition:translate 1.2s var(--ease);transition-delay:calc(var(--i,0)*.14s)}
+.mo .split.on .li{translate:0 0}
+.mo .wipe{clip-path:inset(0 100% 0 0);transition:clip-path 1.5s cubic-bezier(.77,0,.18,1)}
+.mo .wipe.on{clip-path:inset(0 0 0 0)}
+.mo .par{translate:0 var(--py,0px);will-change:translate}
+.mo .hero .hin>*{opacity:0;translate:0 30px}
+.mo.go .hero .hin>*{opacity:1;translate:0 0;transition:opacity 1.2s ease,translate 1.2s var(--ease);transition-delay:calc(var(--h,0)*.16s + .1s)}
+.mo .hero-cards figure{opacity:0;scale:.92}
+.mo.go .hero-cards figure{opacity:1;scale:1;transition:opacity 1.4s ease,scale 1.6s var(--ease);transition-delay:calc(var(--h,0)*.2s + .6s)}
+.mo.go .hero-cards figure{animation:float 7s ease-in-out infinite;animation-delay:calc(var(--h,0)*-1.4s)}
+
+@keyframes kb{0%{scale:1.04}100%{scale:1.15}}
+@keyframes glow{0%,100%{filter:drop-shadow(0 0 14px rgba(190,120,255,.55)) drop-shadow(0 0 44px rgba(150,70,255,.35))}50%{filter:drop-shadow(0 0 24px rgba(225,130,255,.95)) drop-shadow(0 0 74px rgba(170,80,255,.6))}}
+@keyframes sweep{0%,35%{background-position:130% 0}100%{background-position:-130% 0}}
+@keyframes btnShine{0%,55%{left:-60%}100%{left:140%}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes drop{0%{transform:scaleY(0);opacity:0}40%{opacity:1}100%{transform:scaleY(1);opacity:0}}
+@keyframes introLogo{to{opacity:1;translate:0 0;scale:1}}
+@keyframes introLine{to{width:260px}}
+@keyframes introFail{to{opacity:0;visibility:hidden}}
+
+/* 幕 */
+.intro{display:none}
+.mo .intro{position:fixed;inset:0;z-index:300;background:#07040c;display:flex;align-items:center;justify-content:center;transition:transform 1.2s cubic-bezier(.77,0,.18,1);animation:introFail .5s 6s forwards;overflow:hidden}
+.mo .intro::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(150,70,255,.3),transparent 60%)}
+.mo .intro.out{transform:translateY(-100%)}
+.intro-in{position:relative;display:flex;flex-direction:column;align-items:center}
+.intro-in .lg{width:min(760px,70vw);opacity:0;translate:0 20px;scale:.94;animation:introLogo 1.3s .15s var(--ease) forwards}
+.intro-in i{display:block;height:1px;width:0;background:linear-gradient(90deg,transparent,#e0c4ff,transparent);margin-top:26px;animation:introLine 1.2s .5s forwards}
+</style>
+<meta property="og:site_name" content="CLUB AREENA">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://jintengyixiao135-source.github.io/club-areena/pc.html">
+<link rel="canonical" href="https://jintengyixiao135-source.github.io/club-areena/pc.html">
+</head>
+<body>
+<div class="intro" id="intro" aria-hidden="true"><div class="intro-in"><span class="logo-wrap lg"><img class="logo" src="img/logo.png" alt=""><span class="sweep"></span></span><i></i></div></div>
+<div class="prog" id="prog"></div>
+<div class="glowc" id="glowc"></div>
+
+<div class="stage" id="stage" aria-hidden="true">
+  <div class="layer on"><img src="img/hero.jpg" alt=""></div>
+  <div class="layer"><img src="img/store2.jpg" alt=""></div>
+  <div class="layer"><img src="img/store3.jpg" alt=""></div>
+  <div class="shade"></div>
+</div>
+
+<header class="hd" id="hd">
+  <a class="lg" href="#top" aria-label="CLUB AREENA"><img src="img/logo.png" alt="CLUB AREENA"></a>
+  <nav aria-label="メニュー">
+    <a href="#about">Concept</a><a href="#group" data-group>Group</a><a href="#cast" data-cast="on">Cast</a><a href="#cast" data-cast="off">Inside</a><a href="#system">System</a><a href="#recruit">Recruit</a><a href="#access">Access</a>
+  </nav>
+  <div class="r">
+    <a class="tel-n" data-tel data-tel-text href="#"></a>
+    <a class="btn dm" data-dm href="#" target="_blank" rel="noopener">DMする</a>
+    <a class="btn dm" data-line href="#" target="_blank" rel="noopener">LINE</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero" data-bg="0" data-lite>
+  <canvas class="pt" id="pt"></canvas>
+  <div class="hin">
+    <div class="eyebrow" style="--h:0" data-s="GROUP_NAME,AREA_EN" data-join=" ／ "></div>
+    <span class="logo-wrap" style="--h:1"><img class="logo" src="img/logo.png" alt="CLUB AREENA"><span class="sweep"></span></span>
+    <h1 class="split" style="--h:2">楽しく飲んで、<br><span class="hl">癒される夜を。</span></h1>
+    <p class="sub" style="--h:3" data-s="HERO_SUB"></p>
+    <div class="chips" style="--h:4"><span data-s="HOURS" data-pre="OPEN "></span><span data-s="HOLIDAY_SHORT"></span><span data-s="PARKING"></span></div>
+    <div class="btns" style="--h:5">
+      <a class="btn tel" data-tel href="#"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>電話で問い合わせる</a>
+      <a class="btn dm" data-dm href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor"/></svg>InstagramのDMで問い合わせ</a>
+      <a class="btn dm" data-line href="#" target="_blank" rel="noopener">LINEで問い合わせ</a>
+    </div>
+  </div>
+  <div class="hero-cards" aria-hidden="true">
+    <figure class="a par" data-speed=".10" style="--h:0"><img data-cast-src="img/cast01.jpg" data-alt-src="img/store1.jpg" alt=""></figure>
+    <figure class="b par" data-speed="-.07" style="--h:1"><img data-cast-src="img/cast07.jpg" data-alt-src="img/store3.jpg" alt=""></figure>
+    <figure class="c par" data-speed=".16" style="--h:2"><img data-cast-src="img/cast05.jpg" data-alt-src="img/store2.jpg" alt=""></figure>
+    <figure class="d par" data-speed="-.12" style="--h:3"><img data-cast-src="img/cast02.jpg" data-alt-src="img/hero.jpg" alt=""></figure>
+  </div>
+  <div class="scroll"><span>SCROLL</span><i></i></div>
+</section>
+
+<div class="facts" data-bg="0" data-lite data-facts></div>
+
+<section class="sec concept" id="about" data-bg="1">
+  <div class="c grid">
+    <div>
+      <div class="lab">Concept</div>
+      <h2 class="h2 split">気取らず、<br>ほっとできる夜。</h2>
+      <p class="big rv">黒を基調にした落ち着いた店内で、<br>肩の力を抜いて飲める。</p>
+      <p class="rv" data-s="CONCEPT_TEXT"></p>
+      <div class="ev rv" data-row>
+        <p data-row data-s="EVENT_TEXT"></p>
+        <a data-ig data-ig-text href="#" target="_blank" rel="noopener"></a>
+      </div>
+    </div>
+    <div class="collage">
+      <div class="ph p1 wipe par" data-speed=".08"><img src="img/store3.jpg" alt="CLUB AREENAのロゴが光る店内" loading="lazy"></div>
+      <div class="ph p2 wipe par" data-speed="-.1"><img src="img/store1.jpg" alt="ソファ席" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec group" id="group" data-bg="1" data-group>
+  <div class="c">
+    <div class="lab">Group</div>
+    <h2 class="h2 split" data-s="GROUP_NAME"></h2>
+    <p class="tag rv" data-s="GROUP_TAGLINE"></p>
+    <p class="stores-cap rv">グループ店舗</p>
+    <ul class="stores rv" data-group-stores></ul>
+  </div>
+</section>
+
+<section class="cast-pin" id="cast" data-bg="2">
+  <div class="cast-sticky">
+    <div class="c head" data-cast="on">
+      <div class="lab">Cast</div>
+      <h2 class="h2 split">在籍キャストの<span class="hl">一部</span></h2>
+      <p class="lead rv">明るくて話しやすい子が揃っています。スクロールすると、横に流れます。</p>
+    </div>
+    <div class="c head" data-cast="off">
+      <div class="lab">Inside</div>
+      <h2 class="h2 split">店内の様子</h2>
+    </div>
+    <div class="track" id="track" data-rail></div>
+    <div class="castbar"><i id="castbar"></i></div>
+  </div>
+</section>
+
+<section class="sec dim" id="system" data-bg="1">
+  <div class="c sys">
+    <div>
+      <div class="lab">System</div>
+      <h2 class="h2 split">明朗会計。<br>はじめての方も安心。</h2>
+      <div class="price rv" data-row>
+        <b><span data-count-key="SET_PRICE"></span><small>円</small></b>
+        <span class="t" data-s="SET_UNIT" data-join=" ／ "></span>
+      </div>
+    </div>
+    <div>
+      <div class="rows rv" data-pairs="PRICE_ROWS"></div>
+      <p class="note rv" data-s="PRICE_NOTE"></p>
+      <div class="lab" style="margin-top:56px" data-qa-row>Q&amp;A</div>
+      <div class="qs rv" id="qs" role="group" aria-label="気になること" data-qa data-qa-row></div>
+      <div class="ans rv" id="ans" aria-live="polite" data-qa-row></div>
+      <div class="btns rv" style="margin-top:34px">
+        <a class="btn tel" data-tel href="#">電話で予約・相談する</a>
+        <a class="btn dm" data-dm href="#" target="_blank" rel="noopener">DMで予約・相談する</a>
+        <a class="btn dm" data-line href="#" target="_blank" rel="noopener">LINEで予約・相談する</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="recruit">
+  <div class="c rc">
+    <div class="rc-media">
+      <div class="ph m1 wipe par" data-speed=".05"><img data-cast-src="img/cast08.jpg" data-alt-src="img/store1.jpg" data-alt-alt="ソファ席" alt="キャスト" loading="lazy"></div>
+      <div class="ph m2 wipe par" data-speed="-.08"><img data-cast-src="img/cast04.jpg" data-alt-src="img/store3.jpg" data-alt-alt="CLUB AREENAのロゴが光る店内" alt="キャスト" loading="lazy"></div>
+    </div>
+    <div>
+      <div class="lab">Recruit</div>
+      <span class="age rv">18歳以上の方が対象です</span>
+      <h2 class="h2 split">一緒に働く<br><span class="hl">キャストを</span><br>募集しています。</h2>
+      <p class="rc-lead rv" data-s="RECRUIT_LEAD"></p>
+      <div class="pay rv" data-hide-empty>
+        <div data-row><small>平日 日給</small><b><span data-count-key="PAY_WEEKDAY"></span></b><span class="u">円〜</span></div>
+        <div data-row><small>週末 日給</small><b><span data-count-key="PAY_WEEKEND"></span></b><span class="u">円〜</span></div>
+      </div>
+      <p class="pay-note rv" data-s="PAY_NOTE"></p>
+      <div class="tbl rv" data-pairs="PERKS"></div>
+      <ol class="flow rv">
+        <li>電話またはDM<small>質問だけでもOKです。</small></li>
+        <li>面接<small>年齢確認のため、身分証をお持ちください。</small></li>
+        <li>体験入店</li>
+        <li>勤務スタート</li>
+      </ol>
+      <div class="btns rv">
+        <a class="btn tel" data-tel href="#">電話で応募・質問する</a>
+        <a class="btn dm" data-dm href="#" target="_blank" rel="noopener">DMで応募・質問する</a>
+        <a class="btn dm" data-line href="#" target="_blank" rel="noopener">LINEで応募・質問する</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec dim" id="access" data-bg="2">
+  <div class="c acc">
+    <div>
+      <div class="lab">Access</div>
+      <h2 class="h2 split">アクセス</h2>
+      <div class="info rv">
+        <div data-row><span>店名</span><span data-s="SHOP_NAME_FULL"></span></div>
+        <div data-row><span>住所</span><span data-s="ADDRESS,ADDRESS_BLDG" data-join=" "></span></div>
+        <div data-row><span>最寄り駅</span><span data-s="STATION"></span></div>
+        <div data-row><span>営業時間</span><span data-s="HOURS"></span></div>
+        <div data-row><span>定休日</span><span data-s="HOLIDAY"></span></div>
+        <div data-row><span>電話</span><span><a data-tel data-tel-text href="#"></a></span></div>
+      </div>
+      <div class="btns rv" style="margin-top:30px">
+        <a class="btn dm" data-map href="#" target="_blank" rel="noopener">Googleマップで見る</a>
+      </div>
+    </div>
+    <div class="ph wipe par" data-speed=".05"><img src="img/store2.jpg" alt="店内" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="final" data-bg="0" data-lite>
+  <div class="c">
+    <span class="logo-wrap rv"><img class="logo" src="img/logo.png" alt="CLUB AREENA"><span class="sweep"></span></span>
+    <h2 class="h2 split">お待ちしております。</h2>
+    <div class="btns rv">
+      <a class="btn tel" data-tel href="#">電話する</a>
+      <a class="btn dm" data-dm href="#" target="_blank" rel="noopener">InstagramのDMを送る</a>
+      <a class="btn dm" data-line href="#" target="_blank" rel="noopener">LINEで問い合わせる</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p><span data-s="SHOP_NAME"></span><span data-row data-group>（<span data-s="GROUP_NAME"></span>）</span>　<span data-s="ADDRESS,ADDRESS_BLDG" data-join=" "></span></p>
+  <p id="permit" hidden></p>
+  <p style="margin-top:8px">20歳未満の方のご入店・ご飲酒はお断りしております。キャスト募集は18歳以上の方が対象です。</p>
+</footer>
+
+<script src="settings.js?v=20261218"></script>
+<script src="render.js?v=20261211"></script>
+<script>
+(function(){
+  var root=document.documentElement, mo=root.classList.contains('mo');
+  var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+  var clamp=function(v,a,b){return Math.max(a,Math.min(b,v))};
+
+  /* Q&A */
+  var ans=$('#ans'),qb=$$('#qs button');
+  qb.forEach(function(b){b.addEventListener('click',function(){qb.forEach(function(x){x.setAttribute('aria-pressed',x===b)});ans.textContent=b.dataset.a})});
+
+  /* 背景の店内写真を、見ているセクションに合わせて切り替える */
+  var layers=$$('.stage .layer');
+  function pick(el){var i=+el.getAttribute('data-bg')||0;layers.forEach(function(l,k){l.classList.toggle('on',k===i)});root.classList.toggle('lite',el.hasAttribute('data-lite'))}
+  root.classList.add('lite');
+  if('IntersectionObserver' in window){
+    var sio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)pick(e.target)})},{rootMargin:'-45% 0px -45% 0px'});
+    $$('[data-bg]').forEach(function(s){sio.observe(s)});
+  }
+
+  /* ヘッダー・進捗バー */
+  var hd=$('#hd'),prog=$('#prog');
+  function onScroll(){
+    hd.classList.toggle('solid',scrollY>innerHeight*.5);
+    var m=document.documentElement.scrollHeight-innerHeight;
+    prog.style.scale=(m>0?clamp(scrollY/m,0,1):0)+' 1';
+  }
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  if(!mo)return;
+
+  /* 見出しを行ごとに分割 */
+  $$('.split').forEach(function(el){
+    var parts=el.innerHTML.trim().split(/<br\s*\/?>/i);
+    el.innerHTML=parts.map(function(p,i){return '<span class="ln"><span class="li" style="--i:'+i+'">'+p+'</span></span>'}).join('');
+  });
+  function once(els,cb,opt){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);cb(e.target)}})},opt||{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+    els.forEach(function(e){io.observe(e)});
+  }
+  once($$('.rv'),function(e){e.classList.add('on')});
+  once($$('.split').filter(function(e){return !e.closest('.hero')}),function(e){e.classList.add('on')},{threshold:.3});
+  /* clip-path で隠した写真は自分を監視できないので、親を見張って開く */
+  var wp=[];$$('.wipe').forEach(function(w){if(wp.indexOf(w.parentElement)<0)wp.push(w.parentElement)});
+  once(wp,function(p){$$(':scope > .wipe',p).forEach(function(w){w.classList.add('on')})},{threshold:.12});
+
+  /* 数字のカウントアップ(進行率は0〜1にクランプ) */
+  function count(el,dur){
+    dur=dur||1800;var to=parseFloat(el.dataset.count),t0=performance.now();
+    (function step(now){var k=clamp((now-t0)/dur,0,1),v=to*(1-Math.pow(1-k,4));el.textContent=Math.round(v).toLocaleString('en-US');if(k<1)requestAnimationFrame(step)})(t0);
+  }
+  once($$('[data-count]'),count,{threshold:.7});
+
+  /* 視差 + 横に流れるキャスト */
+  var pars=$$('.par'),track=$('#track'),cast=$('#cast'),cbar=$('#castbar'),ticking=false;
+  function frame(){
+    ticking=false;
+    var vh=innerHeight;
+    pars.forEach(function(el){
+      var r=el.getBoundingClientRect();if(r.bottom<-300||r.top>vh+300)return;
+      var sp=parseFloat(el.dataset.speed)||0;
+      el.style.setProperty('--py',(-(r.top+r.height/2-vh/2)*sp).toFixed(1)+'px');
+    });
+    if(cast&&track){
+      var r2=cast.getBoundingClientRect(),total=r2.height-vh,pr=total>0?clamp(-r2.top/total,0,1):0;
+      var dist=Math.max(0,track.scrollWidth-innerWidth+56);
+      track.style.transform='translate3d('+(-pr*dist).toFixed(1)+'px,0,0)';
+      cbar.style.scale=pr+' 1';
+    }
+  }
+  addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(frame)}},{passive:true});
+  addEventListener('resize',frame);frame();
+
+  /* マウスに追従する光 + マグネットボタン */
+  var fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+  if(fine){
+    var g=$('#glowc'),gx=innerWidth/2,gy=innerHeight/2,tx=gx,ty=gy;
+    addEventListener('pointermove',function(e){tx=e.clientX;ty=e.clientY;g.style.opacity=1});
+    (function loop(){gx+=(tx-gx)*.09;gy+=(ty-gy)*.09;g.style.transform='translate3d('+gx+'px,'+gy+'px,0)';requestAnimationFrame(loop)})();
+    $$('.btn').forEach(function(b){
+      b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect(),dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2);b.style.translate=clamp(dx*.18,-12,12)+'px '+clamp(dy*.28,-7,7)+'px'});
+      b.addEventListener('pointerleave',function(){b.style.translate=''});
+    });
+  }
+
+  /* ヒーローに漂う粒 */
+  (function(){
+    var hero=$('.hero'),c=$('#pt');if(!hero||!c)return;
+    var ctx=c.getContext('2d'),dpr=Math.min(2,devicePixelRatio||1),W=0,H=0,ps=[],vis=true;
+    var mk=function(init){return{x:Math.random()*W,y:init?Math.random()*H:H+10,r:.6+Math.random()*1.8,vy:-(.12+Math.random()*.38),vx:(Math.random()-.5)*.18,ph:Math.random()*6.28,sp:.01+Math.random()*.02}};
+    function resize(){var r=hero.getBoundingClientRect();W=r.width;H=r.height;c.width=W*dpr;c.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);ps=[];for(var i=0;i<clamp(Math.round(W/22),30,90);i++)ps.push(mk(true))}
+    resize();addEventListener('resize',resize);
+    new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis)loop()}).observe(hero);
+    function loop(){
+      if(!vis)return;ctx.clearRect(0,0,W,H);
+      ps.forEach(function(p){
+        p.ph+=p.sp;p.y+=p.vy;p.x+=p.vx+Math.sin(p.ph)*.12;if(p.y<-10)Object.assign(p,mk(false));
+        var a=.2+.55*(.5+.5*Math.sin(p.ph*2)),gr=ctx.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r*4);
+        gr.addColorStop(0,'rgba(226,196,255,'+a+')');gr.addColorStop(1,'rgba(226,196,255,0)');
+        ctx.fillStyle=gr;ctx.beginPath();ctx.arc(p.x,p.y,p.r*4,0,6.2832);ctx.fill();
+      });
+      requestAnimationFrame(loop);
+    }
+    loop();
+  })();
+
+  /* 幕開け */
+  var started=false;
+  function start(){
+    if(started)return;started=true;
+    var intro=$('#intro');if(intro){intro.classList.add('out');setTimeout(function(){intro.remove()},1300)}
+    root.classList.add('go');
+    $$('.hero .split').forEach(function(h){h.classList.add('on')});
+  }
+  function go(){setTimeout(start,2600)}
+  if(document.readyState==='complete')go();else addEventListener('load',go);
+  setTimeout(start,5200);
+})();
+</script>
+</body>
+</html>
