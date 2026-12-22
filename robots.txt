@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jintengyixiao135-source.github.io/club-areena/sitemap.xml
